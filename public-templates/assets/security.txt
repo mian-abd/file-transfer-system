@@ -1,0 +1,5 @@
+Contact: https://github.com/mian-abdullah/secure-file-transfer/issues
+Expires: 2026-01-02T05:00:00.000Z
+Acknowledgments: https://github.com/mian-abdullah/secure-file-transfer
+Preferred-Languages: en
+Policy: https://github.com/mian-abdullah/secure-file-transfer
